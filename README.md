@@ -22,34 +22,18 @@ My experience spans frontend and backend development, database architecture, thi
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Technologies & Tools
 
-### Programming Languages
-Python · JavaScript · SQL · HTML5 · CSS3
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7" />
+</p>
 
-### Frontend Development
-React.js · Vite · React Router · Tailwind CSS · shadcn/ui · Responsive Web Design · React Hook Form
-
-### Backend Development
-FastAPI · REST API Development · SQLAlchemy · Pydantic · Authentication · Authorization · JWT · OAuth 2.0 · RBAC
-
-### Database & Data Management
-PostgreSQL · SQL · Database Design · Schema Migrations · Alembic · Query Optimization
-
-### Payment & Third-Party Integrations
-Stripe Checkout · Stripe Webhooks · Payment Verification · Gmail SMTP · Google OAuth · Microsoft OAuth · API Integrations
-
-### AI & LLM Engineering
-LLM API Integration · LangChain · Prompt Engineering · AI Agents · MCP · AI Application Development
-
-### AI Evaluation & Generalist Skills
-LLM Evaluation · Response Quality Assessment · Instruction Following Evaluation · Reasoning Assessment · Output Validation · AI Data Quality
-
-### DevOps & Engineering Tools
-Git · GitHub · Docker · Uvicorn · Postman · CI/CD Workflows · Automated Testing · GitHub Actions
-
-### Testing & Quality Assurance
-Pytest · Vitest · Playwright · API Testing · Debugging · Code Review
+<p align="center">
+  <img src="https://img.shields.io/badge/Stripe-Payment%20Integration-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM-AI%20Applications-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-LLM%20Evaluation-0A7B83?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-AI%20Agents-222222?style=for-the-badge" />
+</p>
 
 ---
 
