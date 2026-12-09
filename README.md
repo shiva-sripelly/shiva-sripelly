@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/shiva-sripelly/shiva-sripelly/main/profile-banner.png"
+    src="https://raw.githubusercontent.com/shiva-sripelly/shiva-sripelly/main/profile-banner.png.png"
     width="100%"
     alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer"
   />
