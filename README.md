@@ -32,10 +32,11 @@ My experience spans frontend and backend development, database architecture, thi
 
 ---
 
-## 💻 Technologies & Tools
+
+<h2>💻 Technologies & Tools</h2>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7&theme=dark" />
 </p>
 
 <p align="center">
@@ -44,6 +45,7 @@ My experience spans frontend and backend development, database architecture, thi
   <img src="https://img.shields.io/badge/AI-LLM%20Evaluation-0A7B83?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MCP-AI%20Agents-222222?style=for-the-badge" />
 </p>
+
 
 ---
 
