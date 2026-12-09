@@ -53,7 +53,7 @@ My experience spans frontend and backend development, database architecture, thi
 
 | Project | Description |
 |---|---|
-| [VOXORA](https://github.com/shiva-sripelly/voice-receptionist) | AI-powered voice receptionist |
+| [VOXORA](https://github.com/shiva-sripelly/VOXORA) | AI-powered voice receptionist |
 | [NEXORA](https://github.com/shiva-sripelly/NEXORA-AI-agentforge) | AI agent workspace |
 | [VELQORIN](https://github.com/shiva-sripelly/Digital-Banking-API) | Digital banking API |
 | [AI Travel Planner](https://github.com/shiva-sripelly/AI-Smart-Travel-Planner) | AI-powered travel planning application |
