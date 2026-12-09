@@ -1,7 +1,13 @@
 
+
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer" />
+  <img
+    src="https://raw.githubusercontent.com/shiva-sripelly/shiva-sripelly/main/profile-banner.png"
+    width="100%"
+    alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer"
+  />
 </p>
+
 
 
 <p align="center">
