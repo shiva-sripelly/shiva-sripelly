@@ -25,7 +25,7 @@ My experience spans frontend and backend development, database architecture, thi
 ## 💻 Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7&theme=dark" />
 </p>
 
 <p align="center">
