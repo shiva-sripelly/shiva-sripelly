@@ -1,7 +1,8 @@
 # 👋 Hi, I'm Shiva
 
-### Full Stack Developer | AI Application Engineer | AI Generalist
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI+Application+Engineer;AI+Evaluation+Enthusiast;Python+%7C+FastAPI+%7C+React;Building+Intelligent+Applications" />
+</p>
 I build end-to-end web applications, scalable backend systems, and intelligent AI-powered solutions.
 
 My experience spans frontend and backend development, database architecture, third-party integrations, payment gateway implementation, and AI application development. I'm also focused on AI evaluation, LLM quality assessment, and solving complex engineering problems.
