@@ -1,4 +1,8 @@
-# 👋 Hi, I'm Shiva
+
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer" />
+</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;AI+Application+Engineer;AI+Evaluation+Enthusiast;Python+%7C+FastAPI+%7C+React;Building+Intelligent+Applications" />
