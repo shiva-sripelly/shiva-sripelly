@@ -72,7 +72,7 @@ My experience spans frontend and backend development, database architecture, thi
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/shiva-sripelly-4a3083228/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shiva-sripelly/)
 - 🐙 [GitHub](https://github.com/shiva-sripelly)
 
 ---
