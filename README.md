@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2bc28dd4-c181-4cf7-b58c-8fdcc71b5a01" />
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
