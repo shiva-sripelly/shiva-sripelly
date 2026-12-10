@@ -1,4 +1,4 @@
-
+<img width="2172" height="724" alt="Neon AI Developer Profile Banner" src="https://github.com/user-attachments/assets/70a34281-d523-480a-89d5-51d6d2443477" />
 
 <p align="center">
   <img
