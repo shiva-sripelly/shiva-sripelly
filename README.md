@@ -1,4 +1,4 @@
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2bc28dd4-c181-4cf7-b58c-8fdcc71b5a01" />
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
@@ -347,9 +347,9 @@ A backend-focused learning management project exploring educational application 
 <p align="center">
   <a href="https://github.com/shiva-sripelly">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=shiva-sripelly&theme=react-dark&hide_border=true&area=true"
+      src="https://ghchart.rshah.org/36BCF7/shiva-sripelly"
       width="100%"
-      alt="GitHub Contribution Activity Graph"
+      alt="GitHub Contribution Activity"
     />
   </a>
 </p>
