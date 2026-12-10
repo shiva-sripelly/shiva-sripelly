@@ -35,9 +35,57 @@ My experience spans frontend and backend development, database architecture, thi
 
 <h2>💻 Technologies & Tools</h2>
 
+
+<h2>💻 Technologies & Tools</h2>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,react,vite,tailwind,html,css,postgres,git,github,docker,postman,githubactions&perline=7&theme=dark" />
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" width="50" alt="Python" />
+  </a>
+  <a href="https://fastapi.tiangolo.com/">
+    <img src="https://skillicons.dev/icons?i=fastapi" width="50" alt="FastAPI" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://skillicons.dev/icons?i=js" width="50" alt="JavaScript" />
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://skillicons.dev/icons?i=react" width="50" alt="React" />
+  </a>
+  <a href="https://vite.dev/">
+    <img src="https://skillicons.dev/icons?i=vite" width="50" alt="Vite" />
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://skillicons.dev/icons?i=tailwind" width="50" alt="Tailwind CSS" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://skillicons.dev/icons?i=html" width="50" alt="HTML" />
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://skillicons.dev/icons?i=css" width="50" alt="CSS" />
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://skillicons.dev/icons?i=postgres" width="50" alt="PostgreSQL" />
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" width="50" alt="Git" />
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub" />
+  </a>
+  <a href="https://www.docker.com/">
+    <img src="https://skillicons.dev/icons?i=docker" width="50" alt="Docker" />
+  </a>
+  <a href="https://www.postman.com/">
+    <img src="https://skillicons.dev/icons?i=postman" width="50" alt="Postman" />
+  </a>
+  <a href="https://docs.github.com/en/actions">
+    <img src="https://skillicons.dev/icons?i=githubactions" width="50" alt="GitHub Actions" />
+  </a>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Stripe-Payment%20Integration-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
