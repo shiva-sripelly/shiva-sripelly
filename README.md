@@ -341,13 +341,17 @@ A backend-focused learning management project exploring educational application 
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shiva-sripelly&theme=tokyo-night&hide_border=true&area=true" />
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shiva-sripelly&theme=github-light&hide_border=true&area=true" alt="GitHub Activity Graph" />
-  </picture>
+  <a href="https://github.com/shiva-sripelly">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=shiva-sripelly&theme=react-dark&hide_border=true&area=true"
+      width="100%"
+      alt="GitHub Contribution Activity Graph"
+    />
+  </a>
 </p>
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
