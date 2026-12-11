@@ -1,8 +1,3 @@
-<!-- ==================== PROFILE BANNER ==================== -->
-
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer" />
-</p>
 
 <!-- ==================== ANIMATED INTRODUCTION ==================== -->
 
