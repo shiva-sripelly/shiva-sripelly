@@ -1,7 +1,8 @@
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
-  <img src="./Name Midnight Neon AI Engineer Banner.png.png" width="100%" alt="Sripelly Shiva - Full Stack Developer and AI Application Engineer" />
+  <img src="./profile-banner.png" width="100%"
+       alt="Sripelly Shivachary - Software Engineer" />
 </p>
 <!-- ==================== ANIMATED INTRODUCTION ==================== -->
 
