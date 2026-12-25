@@ -54,9 +54,7 @@ My technical expertise spans Python backend engineering, frontend development, s
 - 🤝 Open to full-time roles, freelance projects, and technical collaborations.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Time-Open%20to%20Work-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Freelance-Available-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Collaboration-Welcome-7C3AED?style=for-the-badge" />
+  <strong>🟢 Full-Time: Open to Work &nbsp; | &nbsp; 🔵 Freelance: Available &nbsp; | &nbsp; 🟣 Collaboration: Welcome</strong>
 </p>
 
 ---
@@ -81,11 +79,7 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/REST-APIs-009688?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-Microservices-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/OOP-Programming-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/SOLID-Principles-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/API-Integration-16A34A?style=flat-square" />
+  <strong>REST APIs &nbsp; • &nbsp; Microservices &nbsp; • &nbsp; OOP &nbsp; • &nbsp; SOLID Principles &nbsp; • &nbsp; API Integration</strong>
 </p>
 
 ### 🎨 Frontend Development
@@ -115,24 +109,23 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-Router-CA4245?style=flat-square&logo=reactrouter" />
-  <img src="https://img.shields.io/badge/Responsive-Web%20Design-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Frontend-API%20Integration-0891B2?style=flat-square" />
+  <a href="https://reactrouter.com/">
+    <img src="https://img.shields.io/badge/React-Router-CA4245?style=flat-square&logo=reactrouter" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>Responsive Web Design &nbsp; • &nbsp; Frontend API Integration</strong>
 </p>
 
 ### 🏗️ System Design & Software Architecture
 
 <p align="center">
-  <img src="https://img.shields.io/badge/System-Design-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HLD-High%20Level%20Design-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLD-Low%20Level%20Design-7C3AED?style=for-the-badge" />
+  <strong>System Design &nbsp; • &nbsp; High Level Design (HLD) &nbsp; • &nbsp; Low Level Design (LLD)</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Scalable-Architecture-0D9488?style=flat-square" />
-  <img src="https://img.shields.io/badge/Software-Design%20Patterns-F59E0B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Database-Architecture-4169E1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Event%20Driven-Architecture%20Concepts-9333EA?style=flat-square" />
+  Scalable Architecture &nbsp; | &nbsp; Software Design Patterns &nbsp; | &nbsp; Database Architecture &nbsp; | &nbsp; Event-Driven Architecture Concepts
 </p>
 
 ### 🗄️ Databases & ORM
@@ -150,11 +143,16 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Alembic-Migrations-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQL-Queries-4169E1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Database-Optimization-16A34A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data-Modeling-7C3AED?style=flat-square" />
+  <a href="https://www.sqlalchemy.org/">
+    <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square" />
+  </a>
+  <a href="https://alembic.sqlalchemy.org/">
+    <img src="https://img.shields.io/badge/Alembic-Migrations-2563EB?style=flat-square" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>SQL Queries &nbsp; • &nbsp; Database Optimization &nbsp; • &nbsp; Data Modeling</strong>
 </p>
 
 ### 🤖 Artificial Intelligence & LLM Engineering
@@ -172,27 +170,23 @@ My technical expertise spans Python backend engineering, frontend development, s
   <a href="https://groq.com/">
     <img src="https://img.shields.io/badge/Groq-LLM-F55036?style=for-the-badge" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Agents-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Integration-0D9488?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt-Engineering-F59E0B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vector-Search-2563EB?style=for-the-badge" />
   <a href="https://modelcontextprotocol.io/">
     <img src="https://img.shields.io/badge/MCP-Protocol-181717?style=for-the-badge" />
   </a>
 </p>
 
+<p align="center">
+  <strong>AI Agents &nbsp; • &nbsp; Retrieval-Augmented Generation (RAG) &nbsp; • &nbsp; LLM Integration</strong>
+</p>
+
+<p align="center">
+  Prompt Engineering &nbsp; | &nbsp; Vector Search
+</p>
+
 ### 🧠 AI Training & LLM Evaluation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Training-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Evaluation-0D9488?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Code%20Review-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data-Annotation-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Generalist-F59E0B?style=for-the-badge" />
+  <strong>AI Training &nbsp; • &nbsp; LLM Evaluation &nbsp; • &nbsp; AI Code Review &nbsp; • &nbsp; Data Annotation &nbsp; • &nbsp; AI Generalist</strong>
 </p>
 
 - AI response evaluation and quality assessment.
@@ -217,19 +211,13 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data-Preprocessing-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Feature-Engineering-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Model-Evaluation-0D9488?style=flat-square" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Fundamentals-F59E0B?style=flat-square" />
+  <strong>Data Preprocessing &nbsp; • &nbsp; Feature Engineering &nbsp; • &nbsp; Model Evaluation &nbsp; • &nbsp; Machine Learning Fundamentals</strong>
 </p>
 
 ### 🔐 Security & Authentication
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JWT-Authentication-181717?style=flat-square" />
-  <img src="https://img.shields.io/badge/OAuth%202.0-Authorization-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/RBAC-Access%20Control-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/REST%20API-Security-16A34A?style=flat-square" />
+  <strong>JWT Authentication &nbsp; • &nbsp; OAuth 2.0 &nbsp; • &nbsp; RBAC &nbsp; • &nbsp; REST API Security</strong>
 </p>
 
 ### 💳 Payment & Business Integrations
@@ -238,8 +226,10 @@ My technical expertise spans Python backend engineering, frontend development, s
   <a href="https://docs.stripe.com/">
     <img src="https://img.shields.io/badge/Stripe-Payment%20Integration-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Webhooks-Event%20Processing-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OAuth-Authentication-2563EB?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <strong>Webhooks &nbsp; • &nbsp; Event Processing &nbsp; • &nbsp; OAuth Authentication</strong>
 </p>
 
 ### 🛠️ DevOps & Developer Tools
@@ -284,10 +274,7 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CI%2FCD-Pipelines-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Build-Deployment%20Automation-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Containerization-Docker-2496ED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Infrastructure-Terraform-7B42BC?style=for-the-badge" />
+  <strong>CI/CD Pipelines &nbsp; • &nbsp; Build & Deployment Automation &nbsp; • &nbsp; Containerization &nbsp; • &nbsp; Infrastructure Automation</strong>
 </p>
 
 ### ☁️ Cloud Computing (Familiarity)
@@ -299,51 +286,48 @@ My technical expertise spans Python backend engineering, frontend development, s
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AWS-S3-569A31?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AWS-RDS-527FFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AWS-CloudWatch-FF4F8B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cloud--Native-Applications-0891B2?style=for-the-badge" />
+  <strong>Amazon EC2 &nbsp; • &nbsp; Amazon S3 &nbsp; • &nbsp; Amazon RDS &nbsp; • &nbsp; Amazon CloudWatch &nbsp; • &nbsp; Cloud-Native Applications</strong>
 </p>
 
 ### 🧪 Software Testing & Quality Assurance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unit-Testing-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Integration-Testing-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API-Testing-FF6C37?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Regression-Testing-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/UAT-Testing-16A34A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Test-Automation-9333EA?style=flat-square" />
-  <img src="https://img.shields.io/badge/Root%20Cause-Analysis-F59E0B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Code-Review-181717?style=flat-square" />
-</p>
-
-<p align="center">
+  <a href="https://docs.pytest.org/">
+    <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  </a>
   <a href="https://swagger.io/">
     <img src="https://img.shields.io/badge/Swagger-API%20Documentation-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
   </a>
-  <img src="https://img.shields.io/badge/OpenAPI-Specification-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" />
+  <a href="https://www.openapis.org/">
+    <img src="https://img.shields.io/badge/OpenAPI-Specification-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>Unit Testing &nbsp; • &nbsp; Integration Testing &nbsp; • &nbsp; API Testing &nbsp; • &nbsp; Regression Testing</strong>
+</p>
+
+<p align="center">
+  UAT Testing &nbsp; | &nbsp; Test Automation &nbsp; | &nbsp; Root Cause Analysis &nbsp; | &nbsp; Code Review
 </p>
 
 ### 📋 SDLC & Agile Methodologies
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SDLC-Software%20Development-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agile-Methodologies-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Scrum-Familiarity-7C3AED?style=for-the-badge" />
+  <strong>Software Development Life Cycle &nbsp; • &nbsp; Agile Methodologies &nbsp; • &nbsp; Scrum Familiarity</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Jira-Familiarity-0052CC?style=flat-square&logo=jira" />
-  <img src="https://img.shields.io/badge/Confluence-Familiarity-172B4D?style=flat-square&logo=confluence" />
-  <img src="https://img.shields.io/badge/Technical-Documentation-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Incident-Management-F59E0B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Production-Support-16A34A?style=flat-square" />
+  <a href="https://www.atlassian.com/software/jira">
+    <img src="https://img.shields.io/badge/Jira-Familiarity-0052CC?style=flat-square&logo=jira" />
+  </a>
+  <a href="https://www.atlassian.com/software/confluence">
+    <img src="https://img.shields.io/badge/Confluence-Familiarity-172B4D?style=flat-square&logo=confluence" />
+  </a>
+</p>
+
+<p align="center">
+  Technical Documentation &nbsp; | &nbsp; Incident Management &nbsp; | &nbsp; Production Support
 </p>
 
 ---
@@ -361,10 +345,7 @@ My technical expertise spans Python backend engineering, frontend development, s
 An AI receptionist platform designed around business onboarding, conversational AI, appointment scheduling, knowledge management, and call analytics.
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square" />
-<img src="https://img.shields.io/badge/Twilio-Voice%20%26%20SMS-F22F46?style=flat-square" />
+  <strong>Python · FastAPI · Gemini · Twilio Voice & SMS</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/VOXORA">
@@ -381,10 +362,7 @@ An AI receptionist platform designed around business onboarding, conversational 
 An intelligent workspace combining AI conversations, document intelligence, retrieval-augmented generation, vector search, and MCP integrations.
 
 <p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square" />
-<img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square" />
+  <strong>React · FastAPI · RAG · MCP</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/NEXORA-AI-agentforge">
@@ -404,10 +382,7 @@ An intelligent workspace combining AI conversations, document intelligence, retr
 A full-stack banking simulation featuring authentication, fund transfers, double-entry ledger accounting, and payment integration.
 
 <p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" />
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square" />
+  <strong>FastAPI · React · PostgreSQL · Stripe</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/Digital-Banking-API">
@@ -424,10 +399,7 @@ A full-stack banking simulation featuring authentication, fund transfers, double
 A full-stack healthcare application covering patient management, appointments, staff operations, medical workflows, and role-based access.
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" />
+  <strong>Python · FastAPI · React · PostgreSQL</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/Hospital-Managment-System">
@@ -447,10 +419,7 @@ A full-stack healthcare application covering patient management, appointments, s
 An intelligent travel planning platform designed to help travelers discover destinations and generate personalized travel recommendations.
 
 <p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" />
-<img src="https://img.shields.io/badge/AI-Integration-7C3AED?style=flat-square" />
+  <strong>FastAPI · React · MySQL · AI Integration</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/AI-Smart-Travel-Planner">
@@ -467,8 +436,7 @@ An intelligent travel planning platform designed to help travelers discover dest
 A backend-focused learning management project exploring educational application workflows and software architecture.
 
 <p>
-<img src="https://img.shields.io/badge/Backend-Engineering-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <strong>Backend Engineering · JavaScript</strong>
 </p>
 
 <a href="https://github.com/shiva-sripelly/advanced-lms-backend">
@@ -609,11 +577,7 @@ Credential ID: SOV-XP7QFS56
 
 <p align="center">
   <a href="https://github.com/shiva-sripelly">
-    <img
-      src="https://ghchart.rshah.org/36BCF7/shiva-sripelly"
-      width="100%"
-      alt="GitHub Contribution Activity"
-    />
+    <img src="https://ghchart.rshah.org/36BCF7/shiva-sripelly" width="100%" alt="GitHub Contribution Activity" />
   </a>
 </p>
 
