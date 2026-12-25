@@ -21,8 +21,8 @@
   <a href="https://github.com/shiva-sripelly">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
- <a href="mailto:sripellyshiva5405@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sripellyshiva5405@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 </p>
 
@@ -803,8 +803,8 @@ I'm open to opportunities involving:
 <p align="center">
   <a href="https://www.linkedin.com/in/shiva-sripelly/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  <a href="mailto:sripellyshiva5405@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sripellyshiva5405@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 </p>
 
