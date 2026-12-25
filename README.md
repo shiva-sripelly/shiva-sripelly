@@ -1,9 +1,9 @@
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
-  <img src="./profile-banner.png" width="100%"
-       alt="Sripelly Shivachary - Software Engineer" />
+  <img src="./profile-banner.png" width="100%" alt="Sripelly Shivachary - Software Engineer" />
 </p>
+
 <!-- ==================== ANIMATED INTRODUCTION ==================== -->
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="https://github.com/shiva-sripelly">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:shivachary8659@gmail.com">
+  <a href="mailto:sripellyshiva5405@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -36,17 +36,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer and AI Application Engineer** passionate about building scalable software systems, intelligent applications, and real-world business solutions.
+I'm a **Software Engineer, Full Stack Developer and AI Application Engineer** focused on building secure, scalable software systems, intelligent applications, and real-world business solutions.
 
-My technical interests span backend engineering, frontend development, database architecture, payment integrations, AI-powered applications, and LLM evaluation.
+My technical expertise spans Python backend engineering, frontend development, system design, database architecture, microservices, DevOps, payment integrations, and AI-powered applications.
 
 - 🚀 Building production-oriented full-stack applications.
+- ⚙️ Designing scalable REST APIs, microservices, and backend architectures.
+- 🏗️ Working with HLD, LLD, design patterns, and database architecture.
+- 🔐 Implementing secure authentication, authorization, and role-based access control.
+- 💳 Developing payment integrations and transaction workflows.
+- 🛠️ Working with Docker, Kubernetes, CI/CD pipelines, and deployment automation.
 - 🤖 Developing AI-powered applications and exploring agentic workflows.
-- ⚙️ Designing scalable REST APIs and backend architectures.
-- 💳 Implementing payment integrations and transaction workflows.
-- 🧠 Exploring LLMs, RAG, AI Agents, and Model Context Protocol.
-- 🧪 Interested in AI evaluation, reasoning assessment, and response quality.
-- 🔍 Focused on debugging, code quality, system design, and problem-solving.
+- 🧠 Working with LLM integration, RAG, AI Agents, and Model Context Protocol.
+- 🧪 Focusing on AI training, LLM evaluation, AI code review, and data annotation.
+- 🔍 Performing software testing, debugging, root cause analysis, and code quality improvements.
+- 🌐 Interested in Forward Deployed Engineering and cloud-native applications.
 - 🤝 Open to full-time roles, freelance projects, and technical collaborations.
 
 <p align="center">
@@ -63,48 +67,94 @@ My technical interests span backend engineering, frontend development, database 
 
 <p align="center">
   <a href="https://www.python.org/">
-    <img src="https://skillicons.dev/icons?i=python" width="55" alt="Python" title="Python" />
+    <img src="https://skillicons.dev/icons?i=python" width="55" alt="Python" />
   </a>
   <a href="https://fastapi.tiangolo.com/">
-    <img src="https://skillicons.dev/icons?i=fastapi" width="55" alt="FastAPI" title="FastAPI" />
+    <img src="https://skillicons.dev/icons?i=fastapi" width="55" alt="FastAPI" />
   </a>
-  <a href="https://www.postgresql.org/">
-    <img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL" title="PostgreSQL" />
+  <a href="https://www.djangoproject.com/">
+    <img src="https://skillicons.dev/icons?i=django" width="55" alt="Django" />
   </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL" title="MySQL" />
+  <a href="https://flask.palletsprojects.com/">
+    <img src="https://skillicons.dev/icons?i=flask" width="55" alt="Flask" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/REST-APIs-009688?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Alembic-Migrations-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/RBAC-Authorization-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Architecture-Microservices-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/OOP-Programming-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/SOLID-Principles-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/API-Integration-16A34A?style=flat-square" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="center">
   <a href="https://react.dev/">
-    <img src="https://skillicons.dev/icons?i=react" width="55" alt="React" title="React" />
+    <img src="https://skillicons.dev/icons?i=react" width="55" alt="React" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://skillicons.dev/icons?i=js" width="55" alt="JavaScript" title="JavaScript" />
+    <img src="https://skillicons.dev/icons?i=js" width="55" alt="JavaScript" />
+  </a>
+  <a href="https://www.typescriptlang.org/">
+    <img src="https://skillicons.dev/icons?i=ts" width="55" alt="TypeScript" />
   </a>
   <a href="https://vite.dev/">
-    <img src="https://skillicons.dev/icons?i=vite" width="55" alt="Vite" title="Vite" />
+    <img src="https://skillicons.dev/icons?i=vite" width="55" alt="Vite" />
   </a>
   <a href="https://tailwindcss.com/">
-    <img src="https://skillicons.dev/icons?i=tailwind" width="55" alt="Tailwind CSS" title="Tailwind CSS" />
+    <img src="https://skillicons.dev/icons?i=tailwind" width="55" alt="Tailwind CSS" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-    <img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML" title="HTML" />
+    <img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-    <img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS" title="CSS" />
+    <img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Router-CA4245?style=flat-square&logo=reactrouter" />
+  <img src="https://img.shields.io/badge/Responsive-Web%20Design-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Frontend-API%20Integration-0891B2?style=flat-square" />
+</p>
+
+### 🏗️ System Design & Software Architecture
+
+<p align="center">
+  <img src="https://img.shields.io/badge/System-Design-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HLD-High%20Level%20Design-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLD-Low%20Level%20Design-7C3AED?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Scalable-Architecture-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/Software-Design%20Patterns-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Database-Architecture-4169E1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Event%20Driven-Architecture%20Concepts-9333EA?style=flat-square" />
+</p>
+
+### 🗄️ Databases & ORM
+
+<p align="center">
+  <a href="https://www.postgresql.org/">
+    <img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL" />
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL" />
+  </a>
+  <a href="https://redis.io/">
+    <img src="https://skillicons.dev/icons?i=redis" width="55" alt="Redis" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Alembic-Migrations-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL-Queries-4169E1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Database-Optimization-16A34A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data-Modeling-7C3AED?style=flat-square" />
 </p>
 
 ### 🤖 Artificial Intelligence & LLM Engineering
@@ -116,17 +166,70 @@ My technical interests span backend engineering, frontend development, database 
   <a href="https://ai.google.dev/">
     <img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
   </a>
-  <a href="https://modelcontextprotocol.io/">
-    <img src="https://img.shields.io/badge/MCP-Protocol-181717?style=for-the-badge" />
+  <a href="https://www.langchain.com/">
+    <img src="https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  </a>
+  <a href="https://groq.com/">
+    <img src="https://img.shields.io/badge/Groq-LLM-F55036?style=for-the-badge" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Agents-7C3AED?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Evaluation-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-Integration-0D9488?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Prompt-Engineering-F59E0B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Vector-Search-2563EB?style=for-the-badge" />
+  <a href="https://modelcontextprotocol.io/">
+    <img src="https://img.shields.io/badge/MCP-Protocol-181717?style=for-the-badge" />
+  </a>
+</p>
+
+### 🧠 AI Training & LLM Evaluation
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Training-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-Evaluation-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Code%20Review-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data-Annotation-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Generalist-F59E0B?style=for-the-badge" />
+</p>
+
+- AI response evaluation and quality assessment.
+- AI-generated code review and debugging.
+- Technical reasoning and instruction-following evaluation.
+- Data annotation and structured feedback.
+- AI error identification and response comparison.
+- Software engineering tasks for AI model evaluation.
+
+### 📊 Machine Learning & Data Processing
+
+<p align="center">
+  <a href="https://scikit-learn.org/">
+    <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  </a>
+  <a href="https://pandas.pydata.org/">
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  </a>
+  <a href="https://numpy.org/">
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data-Preprocessing-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Feature-Engineering-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Model-Evaluation-0D9488?style=flat-square" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Fundamentals-F59E0B?style=flat-square" />
+</p>
+
+### 🔐 Security & Authentication
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JWT-Authentication-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-Authorization-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/RBAC-Access%20Control-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST%20API-Security-16A34A?style=flat-square" />
 </p>
 
 ### 💳 Payment & Business Integrations
@@ -143,26 +246,104 @@ My technical interests span backend engineering, frontend development, database 
 
 <p align="center">
   <a href="https://git-scm.com/">
-    <img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" title="Git" />
+    <img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" />
   </a>
   <a href="https://github.com/">
-    <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" title="GitHub" />
+    <img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" />
   </a>
   <a href="https://www.docker.com/">
-    <img src="https://skillicons.dev/icons?i=docker" width="55" alt="Docker" title="Docker" />
+    <img src="https://skillicons.dev/icons?i=docker" width="55" alt="Docker" />
+  </a>
+  <a href="https://kubernetes.io/">
+    <img src="https://skillicons.dev/icons?i=kubernetes" width="55" alt="Kubernetes" />
+  </a>
+  <a href="https://www.jenkins.io/">
+    <img src="https://skillicons.dev/icons?i=jenkins" width="55" alt="Jenkins" />
+  </a>
+  <a href="https://developer.hashicorp.com/terraform">
+    <img src="https://skillicons.dev/icons?i=terraform" width="55" alt="Terraform" />
   </a>
   <a href="https://docs.github.com/en/actions">
-    <img src="https://skillicons.dev/icons?i=githubactions" width="55" alt="GitHub Actions" title="GitHub Actions" />
+    <img src="https://skillicons.dev/icons?i=githubactions" width="55" alt="GitHub Actions" />
   </a>
+  <a href="https://www.kernel.org/">
+    <img src="https://skillicons.dev/icons?i=linux" width="55" alt="Linux" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://www.postman.com/">
-    <img src="https://skillicons.dev/icons?i=postman" width="55" alt="Postman" title="Postman" />
+    <img src="https://skillicons.dev/icons?i=postman" width="55" alt="Postman" />
   </a>
   <a href="https://code.visualstudio.com/">
-    <img src="https://skillicons.dev/icons?i=vscode" width="55" alt="VS Code" title="VS Code" />
+    <img src="https://skillicons.dev/icons?i=vscode" width="55" alt="VS Code" />
   </a>
   <a href="https://nginx.org/">
-    <img src="https://skillicons.dev/icons?i=nginx" width="55" alt="Nginx" title="Nginx" />
+    <img src="https://skillicons.dev/icons?i=nginx" width="55" alt="Nginx" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CI%2FCD-Pipelines-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Build-Deployment%20Automation-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Containerization-Docker-2496ED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Infrastructure-Terraform-7B42BC?style=for-the-badge" />
+</p>
+
+### ☁️ Cloud Computing (Familiarity)
+
+<p align="center">
+  <a href="https://aws.amazon.com/">
+    <img src="https://skillicons.dev/icons?i=aws" width="65" alt="AWS" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-EC2-FF9900?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-S3-569A31?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-RDS-527FFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-CloudWatch-FF4F8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud--Native-Applications-0891B2?style=for-the-badge" />
+</p>
+
+### 🧪 Software Testing & Quality Assurance
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unit-Testing-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Integration-Testing-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/API-Testing-FF6C37?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Regression-Testing-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/UAT-Testing-16A34A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Test-Automation-9333EA?style=flat-square" />
+  <img src="https://img.shields.io/badge/Root%20Cause-Analysis-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Code-Review-181717?style=flat-square" />
+</p>
+
+<p align="center">
+  <a href="https://swagger.io/">
+    <img src="https://img.shields.io/badge/Swagger-API%20Documentation-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  </a>
+  <img src="https://img.shields.io/badge/OpenAPI-Specification-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" />
+</p>
+
+### 📋 SDLC & Agile Methodologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SDLC-Software%20Development-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agile-Methodologies-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scrum-Familiarity-7C3AED?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jira-Familiarity-0052CC?style=flat-square&logo=jira" />
+  <img src="https://img.shields.io/badge/Confluence-Familiarity-172B4D?style=flat-square&logo=confluence" />
+  <img src="https://img.shields.io/badge/Technical-Documentation-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Incident-Management-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Production-Support-16A34A?style=flat-square" />
 </p>
 
 ---
@@ -306,14 +487,98 @@ A backend-focused learning management project exploring educational application 
 
 ---
 
+## 🏆 Verified Certifications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎓 Oracle Certification</h3>
+
+<strong>Agentic AI Certified Foundations Associate</strong>
+
+Issued by Oracle — December 2026
+
+Valid until December 2028
+
+<br/>
+
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=DD3637CDFF0A94C6A48870E133633F98C427D77893486C2ACA839FC53AD76949">
+<img src="https://img.shields.io/badge/Oracle-Verify%20Certification-C74634?style=for-the-badge&logo=oracle&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤖 AI Training and Evaluation</h3>
+
+<strong>AI Training and Evaluation: The Basics</strong>
+
+Issued by Sovrano AI — November 2026
+
+Credential ID: SOV-4XS1WBWW
+
+<br/>
+
+<a href="https://app.sovrano.ai/certificate?certId=SOV-4XS1WBWW">
+<img src="https://img.shields.io/badge/Sovrano%20AI-Verify%20Certificate-0077B5?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧠 Evaluating AI Answers</h3>
+
+<strong>AI Response Evaluation</strong>
+
+Issued by Sovrano AI — November 2026
+
+Credential ID: SOV-9J9RE7QS
+
+<br/>
+
+<a href="https://app.sovrano.ai/certificate?certId=SOV-9J9RE7QS">
+<img src="https://img.shields.io/badge/Sovrano%20AI-Verify%20Certificate-0077B5?style=for-the-badge" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>✍️ Spot AI Writing</h3>
+
+<strong>AI Writing Assessment</strong>
+
+Issued by Sovrano AI — December 2026
+
+Credential ID: SOV-XP7QFS56
+
+<br/>
+
+<a href="https://app.sovrano.ai/certificate?certId=SOV-XP7QFS56">
+<img src="https://img.shields.io/badge/Sovrano%20AI-Verify%20Certificate-0077B5?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🎯 Current Focus
 
-- Building scalable, production-oriented AI applications.
+- Building scalable, production-oriented full-stack and AI applications.
+- Improving backend architecture, microservices, and distributed system design.
 - Developing AI agents and intelligent automation workflows.
 - Exploring Retrieval-Augmented Generation and MCP.
-- Improving backend architecture and distributed system design.
+- Working with DevOps, containerization, and CI/CD pipelines.
+- Developing skills in cloud-native applications and infrastructure automation.
 - Exploring Forward Deployed Engineering practices.
 - Evaluating LLM responses, reasoning, and instruction following.
+- Reviewing AI-generated code and identifying technical errors.
+- AI training, data annotation, and structured evaluation.
 - Contributing to software engineering and AI evaluation projects.
 
 ---
@@ -339,7 +604,6 @@ A backend-focused learning management project exploring educational application 
 </p>
 
 ---
-
 
 ## 📈 Contribution Activity
 
@@ -375,11 +639,15 @@ Enable this section after the snake workflow runs successfully.
 
 I'm open to opportunities involving:
 
-- Full Stack Software Engineering
-- Backend Development
+- Software Engineering
+- Full Stack Development
+- Python Backend Engineering
+- System Design and Software Architecture
+- DevOps and CI/CD
 - AI Application Engineering
 - Forward Deployed Engineering
 - AI Training and LLM Evaluation
+- AI Code Review and Data Annotation
 - AI Generalist Projects
 - Freelance Software Development
 - Open Source Contributions
@@ -388,7 +656,7 @@ I'm open to opportunities involving:
   <a href="https://www.linkedin.com/in/shiva-sripelly/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:shivachary8659@gmail.com">
+  <a href="mailto:sripellyshiva5405@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
